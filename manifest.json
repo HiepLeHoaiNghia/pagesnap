@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "PageSnap — Web to Markdown & HTML Snapshot",
   "version": "1.0.0",
-  "description": "Convert web pages to clean, AI-ready Markdown and standalone offline HTML snapshots with one click.",
+  "description": "Clip any live web component into scoped HTML & CSS, clean Markdown, or AI prompts for Cursor, Claude Code & v0. 100% local.",
   "permissions": [
     "activeTab",
     "clipboardWrite",
