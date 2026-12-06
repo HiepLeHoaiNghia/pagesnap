@@ -6,7 +6,7 @@ This document contains all pre-written copy, visual asset mappings, and permissi
 
 ## 🏷️ 1. Store Metadata
 
-- **Extension Name:** `PageSnap — Web to Markdown & HTML Snapshot`
+- **Extension Name:** `PageSnap — UI, Motion & 3D Clipper for AI`
 - **Category:** `Productivity` (Secondary: `Workflow & Planning`)
 - **Language:** `English`
 - **Pricing:** `Free`
@@ -15,14 +15,14 @@ This document contains all pre-written copy, visual asset mappings, and permissi
 
 ## 📝 2. Descriptions
 
-### Summary / Short Description (123 / 132 chars max)
-> Clip any live web component into scoped HTML & CSS, clean Markdown, or AI prompts for Cursor, Claude Code & v0. 100% local.
+### Summary / Short Description (121 / 132 chars max)
+> Clip live UI components, CSS hover animations, 3D WebGL assets & clean Markdown for Cursor, Claude Code & v0. 100% local.
 
 ### Detailed Description
 ```text
-PageSnap — The 1-Click Web Component Clipper for AI Coding Agents.
+PageSnap — 1-Click UI Component, Motion Replay & 3D WebGL Clipper for AI Coding Agents.
 
-Stop feeding messy browser DOM dumps to your AI. Inspect any live UI component, documentation page, or web article and export clean scoped HTML & CSS, structured AI prompts, or distraction-free Markdown in one click.
+Stop pasting messy DevTools DOM dumps or flat screenshots into Cursor, Claude Code, and v0. Inspect any live UI component, interactive hover animation, 3D WebGL canvas, or technical docs page and export scoped HTML & CSS, measured motion replay, structured AI prompts, or clean Markdown in one click.
 
 Works out of the box with Cursor, Claude Code, v0, ChatGPT, and Obsidian — 100% local in your browser with zero telemetry and zero background network interference.
 

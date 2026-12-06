@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "PageSnap — Web to Markdown & HTML Snapshot",
+  "name": "PageSnap — UI, Motion & 3D Clipper for AI",
   "version": "1.1.0",
-  "description": "Clip any live web component into scoped HTML & CSS, clean Markdown, or AI prompts for Cursor, Claude Code & v0. 100% local.",
+  "description": "Clip live UI components, CSS hover animations, 3D WebGL assets & clean Markdown for Cursor, Claude Code & v0. 100% local.",
   "permissions": [
     "activeTab",
     "clipboardWrite",
