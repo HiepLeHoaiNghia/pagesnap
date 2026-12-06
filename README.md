@@ -2,16 +2,18 @@
 
 # <img src="docs/images/pagesnap-logo.svg?v=3" alt="PageSnap Logo" width="38" align="absmiddle" /> PageSnap
 
-> **The 1-click web component &amp; animation clipper for AI coding agents.**
-> Stop feeding messy browser DOM dumps to your AI — capture live UI components, interactive animations, 3D WebGL asset blueprints, or distraction-free Markdown in one click.
+> **1-click UI component, interactive CSS motion replay &amp; 3D WebGL clipper for AI coding agents.**
+> Stop pasting messy DevTools DOM dumps or flat screenshots into your AI — capture scoped HTML &amp; CSS, measured hover animations, 3D WebGL asset blueprints, or clean Markdown in one click.
 
 Works out of the box with **Cursor**, **Claude Code**, **v0**, **ChatGPT**, and **Obsidian** — 100% local in **Chrome**, **Edge**, and **Brave** (zero telemetry, zero network interference).
 
-[![Add to Chrome](https://img.shields.io/badge/Chrome_Web_Store-Add_to_Chrome-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/pagesnap-—-web-to-markdow/npfkcjfemkkonkkhceammjhfkpkbnkke)
-[![Download ZIP](https://img.shields.io/badge/Download_Extension-v1.0.0_ZIP-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HiepLeHoaiNghia/pagesnap/releases/latest)
+[![Add to Chrome](https://img.shields.io/badge/Chrome_Web_Store-Add_to_Chrome-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/npfkcjfemkkonkkhceammjhfkpkbnkke)
+[![Download ZIP](https://img.shields.io/badge/Download_Extension-Latest_ZIP-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HiepLeHoaiNghia/pagesnap/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-10B981?style=for-the-badge)](LICENSE)
 
 ![Hero demo on live linear.app: PageSnap detects interactive SVG plates, exports a standalone offline file, and replays the exact cumulative hover lift with zero original JavaScript](docs/assets/demo-motion-replay.gif)
+
+> **Why I built this:** When referencing a real site's pricing card or hover transition for Cursor/Claude Code, screenshots lose the layout math and DevTools copies bring megabytes of unrelated CSS. I built PageSnap to grab just the isolated component, its measured hover motion, or loaded 3D assets cleanly in one click — 100% locally.
 
 ---
 
@@ -21,7 +23,7 @@ Works out of the box with **Cursor**, **Claude Code**, **v0**, **ChatGPT**, and 
 
 Install directly in one click from the official store:
 
-👉 [**Add PageSnap to Chrome**](https://chromewebstore.google.com/detail/pagesnap-—-web-to-markdow/npfkcjfemkkonkkhceammjhfkpkbnkke)
+👉 [**Add PageSnap to Chrome**](https://chromewebstore.google.com/detail/npfkcjfemkkonkkhceammjhfkpkbnkke)
 
 ### Option 2: Manual Install (Load Unpacked)
 
