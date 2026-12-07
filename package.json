@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "start": "./scripts/launch.sh",
-    "test": "node tests/static-checks.mjs && node tests/contract-integrity.test.mjs",
+    "test": "node tests/static-checks.mjs && node tests/contract-integrity.test.mjs && node tests/polar-license-client.test.mjs && node tests/pro-features.test.mjs",
+    "build": "node scripts/package.mjs",
     "commitlint": "commitlint --from origin/develop --to HEAD",
     "test:e2e": "node tests/e2e/e2e-smoke.mjs",
     "package": "node scripts/package.mjs",

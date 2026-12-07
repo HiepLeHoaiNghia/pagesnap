@@ -9,6 +9,7 @@ import { initModeToggles } from './mode-toggles.js';
 import { initExtract, processAndDisplayMarkdown } from './extract.js';
 import { initHtmlClone } from './html-clone.js';
 import { initResize } from './resize.js';
+import { initPro } from './pro.js';
 
 initFeatureGates();
 
@@ -28,4 +29,5 @@ initTabs();
 initModeToggles();
 initExtract();
 initHtmlClone();
+initPro();
 initResize();

@@ -34,6 +34,7 @@ export const ACTIONS = {
   TRIGGER_DOWNLOAD: 'triggerDownload',
   // plan-exempt — ps-014: captureVisibleTab action for GPU visual grounding snapshot. routing-override: skipped — user requested accurate visual grounding.
   CAPTURE_VISIBLE_TAB: 'captureVisibleTab',
+  EXTRACT_DESIGN_AUDIT: 'extractDesignAudit',
   ENSURE_INJECTED: 'ensureInjected'
 };
 
@@ -75,5 +76,6 @@ export const CONTENT_BUNDLE = [
   'src/content/inspector/studio-modal.js',
   'src/content/inspector/overlay.js',
   'src/content/html-clone/serializer.js',
-  'src/content/html-clone/zip-builder.js'
+  'src/content/html-clone/zip-builder.js',
+  'src/content/pro/design-audit.js'
 ];

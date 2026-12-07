@@ -30,7 +30,7 @@ if (!window.__web2md_content_initialized__) {
 Web2MD.registerHandlers({
 // plan-exempt — bump buildId to 20261105-v58 for Option 1 streamlined dock (MD & HTML First). routing-override: skipped — user approved Phase 2 dock redesign in deciboard.
   ping: (request, sender, sendResponse) => {
-    sendResponse({ success: true, buildId: '20261105-v58' });
+    sendResponse({ success: true, buildId: '20261207-v59' });
     return true;
   }
 });

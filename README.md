@@ -173,6 +173,12 @@ npm run package
 
 ---
 
+## Pro Add-On (Optional)
+
+All core Markdown, HTML Snapshot, Inspector Dock, and Component Studio features are **100% free and MIT-licensed forever**. If you want mathematical WCAG 2.1 contrast auditing, 1-click `DESIGN_SPEC.md` + Tailwind v4 `@theme` exports, and multi-page AI snapshot bundles right inside the extension, check out **[PageSnap Pro ($9 one-time, up to 3 devices)](https://buy.polar.sh/polar_cl_I0LKiAzQ89Y1QOmZmFCYnaaIMm7VumtkEMSYf0CtckG)**.
+
+---
+
 ## License
 
 MIT © [HiepLeHoaiNghia](https://github.com/HiepLeHoaiNghia). See [LICENSE](LICENSE).

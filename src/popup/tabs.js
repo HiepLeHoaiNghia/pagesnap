@@ -9,8 +9,11 @@ import { updateStats } from './extract.js';
 const tabMd = document.getElementById('tab-md');
 // plan-exempt — clean tabs layout without redundant studio tab
 const tabHtml = document.getElementById('tab-html');
+const tabPro = document.getElementById('tab-pro');
 const markdownPreview = document.getElementById('markdown-preview');
 const htmlPreviewWrapper = document.getElementById('html-preview-wrapper');
+const proViewWrapper = document.getElementById('pro-view-wrapper');
+const actionsFooter = document.querySelector('.actions-footer');
 const btnCopy = document.getElementById('btn-copy');
 const btnDownload = document.getElementById('btn-download');
 const btnDownloadZip = document.getElementById('btn-download-zip');
@@ -20,6 +23,7 @@ const btnDownloadZip = document.getElementById('btn-download-zip');
 // plan-exempt — dynamic tab buttons for HTML and Markdown
 const TAB_LAYOUT_DISPATCH = {
   markdown: (gridEl) => {
+    if (actionsFooter) actionsFooter.style.display = '';
     if (btnCopy) {
       btnCopy.style.display = 'block';
       btnCopy.innerHTML = '📋 Copy Markdown';
@@ -33,6 +37,7 @@ const TAB_LAYOUT_DISPATCH = {
   },
 // plan-exempt — balanced 2-button footer across both Markdown and HTML tabs
   html: (gridEl) => {
+    if (actionsFooter) actionsFooter.style.display = '';
     if (btnCopy) {
       btnCopy.style.display = 'block';
       btnCopy.innerHTML = '📋 Copy Page HTML';
@@ -43,6 +48,9 @@ const TAB_LAYOUT_DISPATCH = {
     }
     if (btnDownloadZip) btnDownloadZip.style.display = 'none';
     gridEl.style.gridTemplateColumns = '1fr 1fr';
+  },
+  pro: () => {
+    if (actionsFooter) actionsFooter.style.display = 'none';
   }
 };
 
@@ -63,10 +71,12 @@ export function updateFooterActionsVisibility() {
 export function initTabs() {
   const mdSubToolbar = document.getElementById('md-sub-toolbar');
   const htmlSubToolbar = document.getElementById('html-sub-toolbar');
+  const proSubToolbar = document.getElementById('pro-sub-toolbar');
 
   const previewTabs = [
-    { btn: tabMd, view: markdownPreview, name: 'markdown' },
-    { btn: tabHtml, view: htmlPreviewWrapper, name: 'html' }
+    { btn: tabMd, view: markdownPreview, sub: mdSubToolbar, name: 'markdown' },
+    { btn: tabHtml, view: htmlPreviewWrapper, sub: htmlSubToolbar, name: 'html' },
+    { btn: tabPro, view: proViewWrapper, sub: proSubToolbar, name: 'pro' }
   ];
   previewTabs.forEach(tabObj => {
     if (tabObj.btn) {
@@ -87,17 +97,14 @@ export function initTabs() {
               otherObj.view.classList.add('hidden');
             }
           }
-        });
-
-        if (mdSubToolbar && htmlSubToolbar) {
-          if (tabObj.name === 'markdown') {
-            mdSubToolbar.classList.remove('hidden');
-            htmlSubToolbar.classList.add('hidden');
-          } else {
-            mdSubToolbar.classList.add('hidden');
-            htmlSubToolbar.classList.remove('hidden');
+          if (otherObj.sub) {
+            if (otherObj.sub === tabObj.sub) {
+              otherObj.sub.classList.remove('hidden');
+            } else {
+              otherObj.sub.classList.add('hidden');
+            }
           }
-        }
+        });
 
         updateFooterActionsVisibility();
         updateStats();

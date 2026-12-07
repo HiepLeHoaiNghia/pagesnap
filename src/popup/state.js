@@ -68,6 +68,8 @@ export const appState = {
   currentMarkdown: '',
   currentHtml: '',
   currentPackage: null,
+  currentDesignAudit: null,
+  proActive: false,
   activePreviewTab: 'markdown',
   activeTabId: null,
   activeFrameId: 0

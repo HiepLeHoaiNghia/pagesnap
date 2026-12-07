@@ -34,7 +34,7 @@ export function ensureContentInjected(tabId, frameId = 0) {
 // plan-exempt — bump buildId to 20261105-v58: Option 1 streamlined dock (MD & HTML First). routing-override: skipped — user approved Phase 2 dock redesign in deciboard.
       try {
         const pingRes = await chrome.tabs.sendMessage(tabId, { action: ACTIONS.PING }, { frameId });
-        if (!pingRes || pingRes.buildId !== '20261105-v58') {
+        if (!pingRes || pingRes.buildId !== '20261207-v59') {
           await injectFiles(tabId, frameId, CONTENT_BUNDLE);
         }
       } catch (err) {
